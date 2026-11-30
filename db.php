@@ -1,13 +1,14 @@
 <?php
 // Połączenie z bazą danych MySQL.
-$host = 'localhost';
-$dbname = 'gamevault';
-$username = 'root';
-$password = '';
+$host = 'db.fr-roub1.bengt.wasmernet.com';
+$port = '20184';
+$dbname = 'azabra';
+$username = 'user_f80e35dd';
+$password = 'pw_ZVVCZcgL6Q2h7cc1bxfk7CyGXGFYEWXq';
 
 try {
     $pdo = new PDO(
-        "mysql:host=$host;dbname=$dbname;charset=utf8mb4",
+        "mysql:host=$host;port=$port;dbname=$dbname;charset=utf8mb4",
         $username,
         $password,
         [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
