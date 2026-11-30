@@ -3,7 +3,7 @@
 $host = 'db.fr-roub1.bengt.wasmernet.com';
 $port = '20184';
 $dbname = 'azabra';
-$username = 'uuser_5446f1ed';
+$username = 'user_5446f1ed';
 $password = 'pw_XbZBvsAWUQpafK8nW4FHD6GHBYtE4dgG';
 
 try {
