@@ -5,8 +5,8 @@
 $host = getenv('db.fr-roub1.bengt.wasmernet.com');
 $port = getenv('20184');
 $dbname = getenv('azabra');
-$username = getenv('user_f80e35dd');
-$password = getenv('pw_ZVVCZcgL6Q2h7cc1bxfk7CyGXGFYEWXq');
+$username = getenv('uuser_5446f1ed');
+$password = getenv('pw_XbZBvsAWUQpafK8nW4FHD6GHBYtE4dgG');
 
 try {
     $pdo = new PDO(
