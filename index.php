@@ -30,13 +30,13 @@ function h($value) { return htmlspecialchars((string)$value, ENT_QUOTES, 'UTF-8'
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GameVault - katalog gier</title>
+    <title>azagame katalog gier</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="topbar">
     <a class="brand" href="index.php">
-        <span class="logo">🎮</span> GameVault
+        <span class="logo">🎮</span> azagame
     </a>
     <a class="button" href="add.php">+ Dodaj grę</a>
 </header>
@@ -94,6 +94,6 @@ function h($value) { return htmlspecialchars((string)$value, ENT_QUOTES, 'UTF-8'
         </div>
     <?php endif; ?>
 </main>
-<footer>GameVault · Projekt szkolny HTML, CSS, PHP i MySQL</footer>
+<footer>azagame Janusz G</footer>
 </body>
 </html>
