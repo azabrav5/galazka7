@@ -35,14 +35,9 @@ function h($value) { return htmlspecialchars((string)$value, ENT_QUOTES, 'UTF-8'
 </head>
 <body>
 <header class="topbar">
-    <div class="game-art">
-    <?php if (!empty($game['image'])): ?>
-        <img src="<?= h($game['image']) ?>" alt="<?= h($game['title']) ?>">
-    <?php else: ?>
-        <span>🎮</span>
-    <?php endif; ?>
-    <small><?= h($game['platform']) ?></small>
-</div>
+    <a class="brand" href="index.php">
+        <span class="logo">🎮</span> GameVault
+    </a>
     <a class="button" href="add.php">+ Dodaj grę</a>
 </header>
 <main class="container">
@@ -72,7 +67,15 @@ function h($value) { return htmlspecialchars((string)$value, ENT_QUOTES, 'UTF-8'
         <div class="game-grid">
         <?php foreach ($games as $game): ?>
             <article class="game-card">
-                <div class="game-art"><span>🎮</span><small><?= h($game['platform']) ?></small></div>
+                <div class="game-art">
+    <?php if (!empty($game['image'])): ?>
+        <img src="<?= h($game['image']) ?>" alt="<?= h($game['title']) ?>">
+    <?php else: ?>
+        <span>🎮</span>
+    <?php endif; ?>
+
+    <small><?= h($game['platform']) ?></small>
+</div>
                 <div class="game-info">
                     <div class="meta"><?= h($game['genre']) ?> · <?= h($game['release_year']) ?></div>
                     <h3><?= h($game['title']) ?></h3>
