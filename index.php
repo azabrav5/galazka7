@@ -35,7 +35,14 @@ function h($value) { return htmlspecialchars((string)$value, ENT_QUOTES, 'UTF-8'
 </head>
 <body>
 <header class="topbar">
-    <a class="brand" href="index.php"><span class="logo">🎮</span> GameVault</a>
+    <div class="game-art">
+    <?php if (!empty($game['image'])): ?>
+        <img src="<?= h($game['image']) ?>" alt="<?= h($game['title']) ?>">
+    <?php else: ?>
+        <span>🎮</span>
+    <?php endif; ?>
+    <small><?= h($game['platform']) ?></small>
+</div>
     <a class="button" href="add.php">+ Dodaj grę</a>
 </header>
 <main class="container">
