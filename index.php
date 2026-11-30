@@ -36,7 +36,7 @@ function h($value) { return htmlspecialchars((string)$value, ENT_QUOTES, 'UTF-8'
 <body>
 <header class="topbar">
     <a class="brand" href="index.php">
-        <span class="logo">🎮</span> azagame
+        <span class="logo">🦓</span> azagame
     </a>
     <a class="button" href="add.php">+ Dodaj grę</a>
 </header>
